@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ✅ Material3 DayNight theme WITH Action Bar -->
+    <style name="Base.Theme.StudentDb" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Customize colors if you like -->
+    </style>
+
+    <style name="Theme.StudentDb" parent="Base.Theme.StudentDb" />
+</resources>
